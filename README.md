@@ -4,6 +4,6 @@ Jednostavna Java desktop aplikacija za prijavu korisnika i osnovnu kontrolu pris
 
 ## Plan i trenutni napredak
 - [x] Postavka repozitorijuma i osnovni model klase `Korisnik`
-- [ ] Grafički prozor za prijavu (`Prijava`) i zaključavanje nakon 3 promašaja
+- [x] Grafički prozor za prijavu (`Prijava`) i zaključavanje nakon 3 promašaja
 - [ ] Korisnički panel nakon prijave (`KorisnickiPanel`) i odjava
 - [ ] Završno testiranje i uputstvo za pokretanje
