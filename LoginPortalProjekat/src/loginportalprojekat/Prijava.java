@@ -6,14 +6,15 @@ import javax.swing.*;
 
 public class Prijava extends JFrame implements ActionListener {
 
-    private Korisnik[] baza = {
+private Korisnik[] baza = {
+        
         new Korisnik("admin", "admin", "Administrator"),
-        new Korisnik("luka", "2026", "Student"),
-        new Korisnik("krstic","Cyber2026", "Security"  ),
         new Korisnik("gost", "abc", "Gost"),
-        new Korisnik("biljana", "Univerzitet", "Student"),
-        new Korisnik("moderator", "sinergija1", "Moderator")
-            
+        new Korisnik("luka", "studenti", "Student"),
+        new Korisnik("biljana", "Univerzitet", "Profesor"),
+        new Korisnik("moderator", "sinergija1", "Moderator"),
+        new Korisnik("krstic", "Cyber2026", "Security")
+
     };
     private int neuspeliPokusaji = 0;
 
