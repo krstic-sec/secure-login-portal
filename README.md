@@ -41,11 +41,11 @@ secure-login-portal/
 | Korisničko ime | Lozinka | Uloga | Ocjena jačine | Status bezbjednosti |
 | :--- | :--- | :--- | :---: | :--- |
 | `admin` | `admin` | Administrator | `1/5` | Slaba (nalazi se na listi čestih lozinki) |
-| `gost` | `1234` | Gost | `2/5` | Slaba (kratka, samo cifre) |
-| `luka` | `Student26` | Student | `4/5` | Srednja (veliko, malo slovo i cifra) |
+| `gost` | `1234567` | Gost | `2/5` | Slaba (kratka, samo cifre) |
+| `luka` | `studenti` | Student | `3/5` | Srednja (duga, samo mala slova) |
 | `biljana` | `Univerzitet` | Profesor | `4/5` | Srednja (duga, velika i mala slova) |
 | `moderator` | `sinergija1` | Moderator | `4/5` | Srednja (duga, mala slova i cifra) |
-| `krstic` | `Cyber2026` | Security Admin | `5/5` | Jaka (svi kriterijumi ispunjeni) |
+| `krstic` | `Cyber2026` | Security | `5/5` | Jaka (svi kriterijumi ispunjeni) |
 
 ---
 
