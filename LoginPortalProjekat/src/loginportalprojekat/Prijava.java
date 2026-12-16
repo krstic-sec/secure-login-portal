@@ -7,8 +7,13 @@ import javax.swing.*;
 public class Prijava extends JFrame implements ActionListener {
 
     private Korisnik[] baza = {
-        new Korisnik("admin", "1234", "Administrator"),
-        new Korisnik("luka", "2026", "Student")
+        new Korisnik("admin", "admin", "Administrator"),
+        new Korisnik("luka", "2026", "Student"),
+        new Korisnik("krstic","Cyber2026", "Security"  ),
+        new Korisnik("gost", "abc", "Gost"),
+        new Korisnik("biljana", "Univerzitet", "Student"),
+        new Korisnik("moderator", "sinergija1", "Moderator")
+            
     };
     private int neuspeliPokusaji = 0;
 
@@ -20,7 +25,7 @@ public class Prijava extends JFrame implements ActionListener {
 
     public Prijava() {
         setTitle("Prijava na sistem");
-        setSize(400, 350);
+        setSize(620, 360);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
