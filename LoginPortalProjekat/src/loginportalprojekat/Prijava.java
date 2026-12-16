@@ -7,9 +7,9 @@ import javax.swing.*;
 public class Prijava extends JFrame implements ActionListener {
 
 private Korisnik[] baza = {
-        
+
         new Korisnik("admin", "admin", "Administrator"),
-        new Korisnik("gost", "abc", "Gost"),
+        new Korisnik("gost", "1234567", "Gost"),
         new Korisnik("luka", "studenti", "Student"),
         new Korisnik("biljana", "Univerzitet", "Profesor"),
         new Korisnik("moderator", "sinergija1", "Moderator"),
