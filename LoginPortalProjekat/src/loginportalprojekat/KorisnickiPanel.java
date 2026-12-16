@@ -10,15 +10,15 @@ public class KorisnickiPanel extends JFrame implements ActionListener {
 
     public KorisnickiPanel(Korisnik korisnik) {
         setTitle("Korisnički panel");
-        setSize(400, 260);
+        setSize(620, 360);
         setDefaultCloseOperation(JFrame.EXIT_ON_CLOSE);
         setLocationRelativeTo(null);
 
         JPanel glavniPanel = new JPanel(new BorderLayout(10, 10));
-        glavniPanel.setBorder(BorderFactory.createEmptyBorder(20, 30, 20, 30));
+        glavniPanel.setBorder(BorderFactory.createEmptyBorder(20, 25, 20, 25));
         glavniPanel.setBackground(new Color(54, 189, 120));
 
-        JPanel kartica = new JPanel(new GridLayout(4, 1, 5, 10));
+        JPanel kartica = new JPanel(new GridLayout(5, 1, 5, 10));
         kartica.setBorder(BorderFactory.createEmptyBorder(15, 20, 15, 20));
         kartica.setBackground(Color.WHITE);
 
@@ -32,6 +32,18 @@ public class KorisnickiPanel extends JFrame implements ActionListener {
         lblStatus.setForeground(new Color(0, 140, 60));
         lblStatus.setFont(new Font("Segoe UI", Font.BOLD, 14));
 
+        int ocjena = korisnik.oceniJacinuLozinke();
+        JLabel lblNapomena = new JLabel("NAPOMENA: Vaša lozinka je ocijenjena sa " + ocjena + "/5 - " + korisnik.getOpisOcjene());
+        lblNapomena.setFont(new Font("Segoe UI", Font.BOLD, 12));
+
+        if (ocjena <= 2) {
+            lblNapomena.setForeground(new Color(217, 48, 37)); 
+        } else if (ocjena <= 4) {
+            lblNapomena.setForeground(new Color(210, 120, 0)); 
+        } else {
+            lblNapomena.setForeground(new Color(0, 140, 60));  
+        }
+
         btnOdjava = new JButton("Odjavi se");
         btnOdjava.setBackground(new Color(244, 43, 35));
         btnOdjava.setForeground(Color.WHITE);
@@ -41,6 +53,7 @@ public class KorisnickiPanel extends JFrame implements ActionListener {
         kartica.add(lblDobrodosli);
         kartica.add(lblUloga);
         kartica.add(lblStatus);
+        kartica.add(lblNapomena);
         kartica.add(btnOdjava);
 
         glavniPanel.add(kartica, BorderLayout.CENTER);
